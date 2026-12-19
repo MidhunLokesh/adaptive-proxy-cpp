@@ -1,0 +1,4 @@
+# One domain per line. Subdomains are blocked too.
+facebook.com
+tiktok.com
+x.com
